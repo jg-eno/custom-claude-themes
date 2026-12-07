@@ -1,0 +1,12 @@
+{
+  "name": "custom-claude-themes",
+  "owner": { "name": "jg-eno" },
+  "description": "Superhero-inspired themes and mods for the Claude Code CLI",
+  "plugins": [
+    {
+      "name": "hero-themes",
+      "source": "./",
+      "description": "Spider-Man and Batman inspired themes for the Claude Code CLI, with matching icons and art"
+    }
+  ]
+}

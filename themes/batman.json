@@ -1,0 +1,44 @@
+{
+  "name": "Batman (Dark Knight)",
+  "base": "dark-ansi",
+  "overrides": {
+    "text": "#d6dbe0",
+    "claude": "#f3d530",
+    "claudeShimmer": "#fff27a",
+
+    "promptBorder": "#505354",
+    "promptBorderShimmer": "#8a8f93",
+    "permission": "#8fa9c4",
+    "permissionShimmer": "#c3d3e4",
+    "suggestion": "#8fa9c4",
+    "remember": "#a7b4c2",
+    "planMode": "#5b7b9a",
+    "autoAccept": "#f3d530",
+    "bashBorder": "#c9a227",
+    "ide": "#5b7b9a",
+
+    "success": "#6fbf73",
+    "error": "#e05252",
+    "warning": "#f0a030",
+    "warningShimmer": "#ffcc80",
+    "merged": "#9b7fd1",
+
+    "subtle": "#4a4d4f",
+    "inactive": "#7d8183",
+    "inactiveShimmer": "#a7a8a3",
+
+    "userMessageBackground": "#16181a",
+    "bashMessageBackgroundColor": "#1c1a12",
+    "selectionBg": "#2e3133",
+
+    "diffAdded": "#1b3322",
+    "diffRemoved": "#3a1c1c",
+    "diffAddedDimmed": "#122218",
+    "diffRemovedDimmed": "#261313",
+    "diffAddedWord": "#2f5c3a",
+    "diffRemovedWord": "#6e2a2a",
+
+    "rate_limit_fill": "#f3d530",
+    "rate_limit_empty": "#2e3133"
+  }
+}

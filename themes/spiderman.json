@@ -1,0 +1,44 @@
+{
+  "name": "Spider-Man (Web-Slinger)",
+  "base": "dark-ansi",
+  "overrides": {
+    "text": "#dbe7ff",
+    "claude": "#e23636",
+    "claudeShimmer": "#ff7a7a",
+
+    "promptBorder": "#447bbe",
+    "promptBorderShimmer": "#8fb4e8",
+    "permission": "#5b8def",
+    "permissionShimmer": "#a3c1ff",
+    "suggestion": "#7fa8e0",
+    "remember": "#9db8e0",
+    "planMode": "#447bbe",
+    "autoAccept": "#c084fc",
+    "bashBorder": "#f0a030",
+    "ide": "#5b8def",
+
+    "success": "#4ade80",
+    "error": "#ff4d6d",
+    "warning": "#f5c542",
+    "warningShimmer": "#ffe08a",
+    "merged": "#a78bfa",
+
+    "subtle": "#5a6478",
+    "inactive": "#8a93a6",
+    "inactiveShimmer": "#b4bccb",
+
+    "userMessageBackground": "#13213a",
+    "bashMessageBackgroundColor": "#1f1a10",
+    "selectionBg": "#2b3784",
+
+    "diffAdded": "#16351f",
+    "diffRemoved": "#3d1418",
+    "diffAddedDimmed": "#0f2416",
+    "diffRemovedDimmed": "#290e11",
+    "diffAddedWord": "#2f6b3e",
+    "diffRemovedWord": "#8a2530",
+
+    "rate_limit_fill": "#e23636",
+    "rate_limit_empty": "#2b3784"
+  }
+}

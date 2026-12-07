@@ -1,0 +1,9 @@
+{
+  "name": "hero-themes",
+  "version": "0.1.0",
+  "description": "Spider-Man and Batman inspired themes for the Claude Code CLI (base: dark-ansi), with matching icons, welcome art and typed-text color",
+  "author": { "name": "jg-eno" },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "experimental": { "themes": "./themes/" }
+}
